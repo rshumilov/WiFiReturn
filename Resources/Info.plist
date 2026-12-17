@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>io.github.rshumilov.WiFiReturn</string>
+<key>CFBundleExecutable</key><string>WiFiReturn</string>
+<key>CFBundleName</key><string>WiFiReturn</string>
+<key>CFBundleDisplayName</key><string>WiFiReturn</string>
+<key>CFBundleShortVersionString</key><string>2.1.1</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleIconFile</key><string>WiFiReturn</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>NSLocationUsageDescription</key><string>WiFiReturn reads Wi-Fi network names to reconnect your Mac to your preferred network.</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>WiFiReturn reads Wi-Fi network names to reconnect your Mac to your preferred network.</string>
+</dict></plist>
